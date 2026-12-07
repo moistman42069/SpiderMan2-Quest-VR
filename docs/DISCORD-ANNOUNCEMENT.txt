@@ -1,0 +1,28 @@
+**Spider-Man 2 Quest VR — testers wanted soon**
+
+An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, running **standalone on Meta Quest 3 / 3S** (Quest 2 and Pro too). It's built on iChris4's **DolphinXR** (Dolphin with OpenXR), with **every feature of John Swing's SM2 Enhanced** built in, and the VR layer from our Silent Hill 3, Ratchet & Clank and Jak and Daxter Quest ports.
+
+**What 0.1.0 brings**
+- First person inside Spider-Man's head, level and steady no matter what the game's camera does
+- Third person in 3D any time; cutscenes always play as 3D cinematics
+- Web swinging with your hands: shoot from either hand, steer with the arm holding the web, pull to web-zip
+- Combat in the spirit of Arkham Shadow: punch toward an enemy to lunge at him, chain hits, punch toward the next guy to lunge there, web-zip into fights, uppercuts, ground slams, dodges with your body, web shots, grabs and throws
+- Every Spider-Man 2 move and upgrade, done by the game itself, so it all feels right
+- Spider-Man's full body: arms and hands following yours, legs moving in the air
+- A wrist HUD in first person, the game's HUD in third, never both
+- A sound and a vibration for every action; flashy impact effects are optional and off by default
+- All of SM2 Enhanced: 60 fps, 16:9, the new cameras, dive, momentum fixes, suit switching, all 65 codes as simple switches
+- The ModDB HD textures and suits (Spider-Man 2: RE and friends) in one tap, the 100% save if you want it
+- Every VR feature on by default, simple options in-game and in the launcher
+
+**What you need**
+Your own copy of **Spider-Man 2 for GameCube** as a disc image (ISO, CISO, GCZ or RVZ). USA first; UK, German, French and Italian are planned. No game files are included; the launcher finds yours and sets everything up.
+
+**Testers wanted**
+The first release is being built now. I'll be looking for players with a Quest 3, 3S, 2 or Pro to swing through New York and report crashes, comfort problems, bugs and anything that feels off. The app writes its own detailed logs, so reporting is easy. Reply here or DM me if you want in.
+
+GitHub (releases land here): <https://github.com/moistman42069/SpiderMan2-Quest-VR>
+
+Huge thanks to John Swing (SM2 Enhanced), iChris4 (DolphinXR), the Dolphin team, and RE_Mods, ThunderTurtle, JayeSGee, KomandoUgur and LifeGeeksYT for the HD textures and suits.
+
+*Spider-Man is © Marvel; Spider-Man 2 (2004) is © Activision. Unofficial fan project, not affiliated with Marvel, Activision or Treyarch.*

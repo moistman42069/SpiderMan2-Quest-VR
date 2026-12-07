@@ -1,0 +1,29 @@
+Spider-Man 2 Quest VR - third-party notices
+
+This app runs your own copy of Spider-Man 2 for the Nintendo GameCube. It contains no game files.
+Spider-Man is a trademark of Marvel; Spider-Man 2 (2004) was developed by Treyarch and published by Activision.
+This is an unofficial fan project, not affiliated with or endorsed by Marvel, Activision, Treyarch, Nintendo or Meta.
+
+License of this work: GNU General Public License v3.0 or later (LICENSES/GPL-3.0-or-later.txt).
+
+------------------------------------------------------------------------------
+DolphinXR (iChris4) - https://github.com/iChris4/dolphinXR - GPL-2.0-or-later
+Dolphin (Dolphin Emulator Project) - https://github.com/dolphin-emu/dolphin - GPL-2.0-or-later
+This repository is a fork of DolphinXR (branch openxr-work, 2026-12-05, commit 5147b932). Their license texts:
+COPYING, LICENSES/GPL-2.0-or-later.txt. Their bundled third-party libraries keep their own licenses: see Externals/
+and LICENSES/ (BSD-3-Clause, CC0-1.0, MIT and others as stated in each component).
+
+SM2 Enhanced (John Swing) - https://github.com/JohnSwingMods/sm2-enhanced - GPL-3.0
+Codes, game settings, controller profile, saves (the 100% save is the player's choice to add), the ModDB catalogue,
+and memory research used by the VR patches. GPL-3.0: LICENSES/GPL-3.0-or-later.txt. Combined with GPL-2.0-or-later
+DolphinXR, the whole is distributed under GPL-3.0-or-later.
+
+OpenXR SDK (The Khronos Group) - Apache-2.0 - Externals/OpenXR (release-1.1.58).
+
+------------------------------------------------------------------------------
+Downloaded by the player, never bundled: the Spider-Man 2: RE HD textures (RE_Mods), the Unofficial Update Pack and
+Vanilla Suit Colors HD (ThunderTurtle), and the suits by JayeSGee, LifeGeeksYT and KomandoUgur, each from its own
+ModDB page and under its authors' terms.
+
+Studied for ideas only, no code or files used: Batman: Arkham Knight VR (Andy Alpa; no license file), the R.E.A.L.
+VR mod (Luke Ross; closed), the Marvel's Spider-Man 2 PC fan VR mod, talkol/spiderman, Batman: Arkham Shadow.
