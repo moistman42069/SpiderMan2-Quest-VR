@@ -1,29 +1,27 @@
 **Spider-Man 2 Quest VR — testers wanted soon**
 
-An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, running **standalone on Meta Quest 3 / 3S** (Quest 2 and Pro too). It's built on iChris4's **DolphinXR** (Dolphin with OpenXR), with **every feature of John Swing's SM2 Enhanced** built in, and the VR layer from our other Quest ports (Silent Hill 3, Ratchet & Clank, Jak and Daxter, Halo).
+An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, **standalone on Quest 3/3S** (2 and Pro too). Built on iChris4's **DolphinXR** with **John Swing's SM2 Enhanced** inside, plus the VR layer from our other Quest ports.
 
 **What 0.1.0 brings**
-- First person inside Spider-Man's head, level and steady no matter what the game's camera does
-- Switch to third person in 3D any time, mid-game; cutscenes always play as 3D cinematics
-- Web swinging with your hands: swing on the trigger or the grip (your pick), Spider-Man's web-shooting hand when you fire, steer with the arm holding the web, pull to web-zip
-- Combat in the spirit of Arkham Shadow: punch toward an enemy to lunge at him, chain hits, punch toward the next guy to lunge there, web-zip into fights, uppercuts, ground slams, dodges with your body, web shots, grabs
-- Every Spider-Man 2 move and upgrade, done by the game itself, so it all feels right
-- Spider-Man's full body: arms and hands following yours, legs moving in the air
-- A phone in your back pocket: grab it for the map, your stats, settings, VR settings and your own music (drop songs in a folder on the Quest; play, skip, shuffle, volume)
-- The game's 3D city map one button away (on your wrist too if you want it); a wrist HUD in first person, the game's HUD in third
-- A sound and a vibration for every action; flashy impact effects are optional and off by default
-- All of SM2 Enhanced: 60 fps, 16:9, the new cameras, dive, momentum fixes, suit switching, all 65 codes as simple switches
-- The ModDB HD textures and suits (Spider-Man 2: RE and friends) in one tap, the 100% save if you want it
-- Every VR feature on by default, every option simple to find, in-game and in the launcher
+- First person in Spider-Man's head, or third person in 3D; switch any time
+- Swing with your hands (trigger or grip, your pick), steer with the web arm, pull to web-zip
+- Arkham Shadow-style combat: punch toward an enemy to lunge at him, chain hits, uppercuts, slams, dodge with your body, web shots, grabs
+- Every SM2 move and upgrade, done by the game itself
+- A phone in your back pocket: map, stats, settings and your own music
+- The 3D city map one button away; a wrist HUD in first person
+- Vibration and sound for every action; flashy effects optional, off by default
+- All of SM2 Enhanced: 60 fps, 16:9, new cameras, momentum fixes, suits, all 65 codes
+- ModDB HD textures and suits in one tap
+- Simple options, in-game and in the launcher
 
 **What you need**
-Your own copy of **Spider-Man 2 for GameCube** as a disc image (ISO, CISO, GCZ or RVZ). USA first; UK, German, French and Italian are planned. No game files are included; the launcher finds yours and sets everything up.
+Your own **Spider-Man 2 GameCube** disc image (ISO, CISO, GCZ or RVZ). USA first, EU versions planned. No game files included.
 
 **Testers wanted**
-The first release is being built now. I'll be looking for players with a Quest 3, 3S, 2 or Pro to swing through New York and report crashes, comfort problems, bugs and anything that feels off. The app writes its own detailed logs, so reporting is easy. Reply here or DM me if you want in.
+Got a Quest 3, 3S, 2 or Pro? Help test it: crashes, comfort, bugs, anything that feels off. The app writes detailed logs, so reporting is easy. Reply here or DM me.
 
-GitHub (releases land here): <https://github.com/moistman42069/SpiderMan2-Quest-VR>
+GitHub: <https://github.com/moistman42069/SpiderMan2-Quest-VR>
 
-Huge thanks to John Swing (SM2 Enhanced), iChris4 (DolphinXR), the Dolphin team, and RE_Mods, ThunderTurtle, JayeSGee, KomandoUgur and LifeGeeksYT for the HD textures and suits.
+Thanks to John Swing, iChris4, the Dolphin team, and RE_Mods, ThunderTurtle, JayeSGee, KomandoUgur and LifeGeeksYT for the HD textures and suits.
 
-*Spider-Man is © Marvel; Spider-Man 2 (2004) is © Activision. Unofficial fan project, not affiliated with Marvel, Activision or Treyarch.*
+*Spider-Man is © Marvel; Spider-Man 2 (2004) is © Activision. Unofficial fan project, not affiliated.*
