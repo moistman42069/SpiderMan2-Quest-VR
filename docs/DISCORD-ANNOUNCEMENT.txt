@@ -1,19 +1,19 @@
 **Spider-Man 2 Quest VR — testers wanted soon**
 
-An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, running **standalone on Meta Quest 3 / 3S** (Quest 2 and Pro too). It's built on iChris4's **DolphinXR** (Dolphin with OpenXR), with **every feature of John Swing's SM2 Enhanced** built in, and the VR layer from our Silent Hill 3, Ratchet & Clank and Jak and Daxter Quest ports.
+An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, running **standalone on Meta Quest 3 / 3S** (Quest 2 and Pro too). It's built on iChris4's **DolphinXR** (Dolphin with OpenXR), with **every feature of John Swing's SM2 Enhanced** built in, and the VR layer from our other Quest ports (Silent Hill 3, Ratchet & Clank, Jak and Daxter, Halo).
 
 **What 0.1.0 brings**
 - First person inside Spider-Man's head, level and steady no matter what the game's camera does
-- Third person in 3D any time; cutscenes always play as 3D cinematics
-- Web swinging with your hands: shoot from either hand, steer with the arm holding the web, pull to web-zip
-- Combat in the spirit of Arkham Shadow: punch toward an enemy to lunge at him, chain hits, punch toward the next guy to lunge there, web-zip into fights, uppercuts, ground slams, dodges with your body, web shots, grabs and throws
+- Switch to third person in 3D any time, mid-game; cutscenes always play as 3D cinematics
+- Web swinging with your hands: swing on the trigger or the grip (your pick), Spider-Man's web-shooting hand when you fire, steer with the arm holding the web, pull to web-zip
+- Combat in the spirit of Arkham Shadow: punch toward an enemy to lunge at him, chain hits, punch toward the next guy to lunge there, web-zip into fights, uppercuts, ground slams, dodges with your body, web shots, grabs
 - Every Spider-Man 2 move and upgrade, done by the game itself, so it all feels right
 - Spider-Man's full body: arms and hands following yours, legs moving in the air
-- A wrist HUD in first person, the game's HUD in third, never both
+- The game's 3D city map one button away (on your wrist too if you want it); a wrist HUD in first person, the game's HUD in third
 - A sound and a vibration for every action; flashy impact effects are optional and off by default
 - All of SM2 Enhanced: 60 fps, 16:9, the new cameras, dive, momentum fixes, suit switching, all 65 codes as simple switches
 - The ModDB HD textures and suits (Spider-Man 2: RE and friends) in one tap, the 100% save if you want it
-- Every VR feature on by default, simple options in-game and in the launcher
+- Every VR feature on by default, every option simple to find, in-game and in the launcher
 
 **What you need**
 Your own copy of **Spider-Man 2 for GameCube** as a disc image (ISO, CISO, GCZ or RVZ). USA first; UK, German, French and Italian are planned. No game files are included; the launcher finds yours and sets everything up.
