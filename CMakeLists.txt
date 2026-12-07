@@ -679,7 +679,18 @@ if(ENABLE_VR)
   set(BUILD_CONFORMANCE_TESTS OFF CACHE BOOL "" FORCE)
   set(BUILD_SDK_TESTS OFF CACHE BOOL "" FORCE)
   set(DYNAMIC_LOADER OFF CACHE BOOL "" FORCE)
+  # SM2 Quest VR: same effect as OpenXR.patch (loader without C++ exceptions), without patching the submodule.
+  # Externals/OpenXR is pinned to release-1.1.58; the 1.1.58 loader CMake adds XRLOADER_DISABLE_EXCEPTION_HANDLING
+  # and JSON_USE_EXCEPTION=0 itself when this is OFF.
+  set(BUILD_LOADER_WITH_EXCEPTION_HANDLING OFF CACHE BOOL "" FORCE)
   add_subdirectory(Externals/OpenXR "${CMAKE_BINARY_DIR}/Externals/OpenXR" EXCLUDE_FROM_ALL)
+  # manifest_file.cpp tests JSON_USE_EXCEPTIONS with #if; Dolphin builds with -Werror=undef (OpenXR.patch defined it).
+  target_compile_definitions(openxr_loader PRIVATE JSON_USE_EXCEPTIONS=0)
+  if(ANDROID)
+    # jnipp (the loader's Android JNI helper) throws; Dolphin builds with -fno-exceptions. The loader's own code
+    # still runs without exception handling (XRLOADER_DISABLE_EXCEPTION_HANDLING).
+    target_compile_options(openxr_loader PRIVATE -fexceptions)
+  endif()
 endif()
 
 if(NOT (WIN32 AND _M_ARM_64))
