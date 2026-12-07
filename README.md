@@ -1,6 +1,33 @@
-<h1 align=center>Spider-Man 2 Quest VR</h1>
+<p align=center><img src="docs/assets/banner.svg" alt="Spider-Man 2 Quest VR" width="100%"></p>
 
-<p align=center><b>v0.1.0 (in development)</b> · standalone Meta Quest 3 (Quest 2, Pro, 3S too) · unofficial fan port · testers wanted soon</p>
+<p align=center>
+  <img alt="Status: in development" src="https://img.shields.io/badge/status-0.1.0%20in%20development-c8102e?style=for-the-badge">
+  <img alt="Meta Quest 3, 3S, 2, Pro" src="https://img.shields.io/badge/Meta%20Quest-3%20%C2%B7%203S%20%C2%B7%202%20%C2%B7%20Pro-1c3faa?style=for-the-badge">
+  <img alt="Standalone" src="https://img.shields.io/badge/standalone-no%20PC%20needed-0a1340?style=for-the-badge">
+  <br>
+  <img alt="Built on DolphinXR" src="https://img.shields.io/badge/built%20on-DolphinXR-1c3faa?style=flat-square">
+  <img alt="SM2 Enhanced inside" src="https://img.shields.io/badge/inside-SM2%20Enhanced-c8102e?style=flat-square">
+  <img alt="OpenXR" src="https://img.shields.io/badge/OpenXR-1.1-0a1340?style=flat-square">
+  <img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-555?style=flat-square">
+</p>
+
+<p align=center><b>Swing through New York with your own hands. Fight with your own fists. Standalone, on your Quest.</b><br>
+<sub>Unofficial fan port · testers wanted soon · bring your own GameCube disc</sub></p>
+
+<table align=center>
+<tr>
+<td align=center width="25%"><h3>🕸️</h3><b>Swing with your hands</b><br><sub>Fire from either hand, on the trigger or the grip. Steer with the arm that holds the web. Pull to web-zip.</sub></td>
+<td align=center width="25%"><h3>👊</h3><b>Fight like Arkham Shadow</b><br><sub>Punch toward an enemy to lunge at him, chain hits, uppercuts, ground slams, dodges with your body.</sub></td>
+<td align=center width="25%"><h3>🥽</h3><b>Be Spider-Man</b><br><sub>First person in his head, level and steady, or third person in 3D. Switch any time.</sub></td>
+<td align=center width="25%"><h3>📱</h3><b>Your phone, your music</b><br><sub>Grab the phone from your back pocket: map, stats, settings, and your own songs.</sub></td>
+</tr>
+<tr>
+<td align=center><h3>⚡</h3><b>SM2 Enhanced inside</b><br><sub>60 fps, 16:9, new cameras, momentum fixes, suit switching, all 65 codes as switches.</sub></td>
+<td align=center><h3>🗺️</h3><b>The 3D city map</b><br><sub>One button away, and on your wrist if you want it.</sub></td>
+<td align=center><h3>🎨</h3><b>HD textures and suits</b><br><sub>Spider-Man 2: RE and friends from ModDB, in one tap.</sub></td>
+<td align=center><h3>⚙️</h3><b>Simple options</b><br><sub>Every VR feature on by default. Same names in the launcher and in the game.</sub></td>
+</tr>
+</table>
 
 Spider-Man 2 (the 2004 GameCube game) in VR, standalone on the Quest, running **your own copy of the disc**, with
 **every feature of [SM2 Enhanced](https://github.com/JohnSwingMods/sm2-enhanced)** by John Swing built in and a VR
@@ -45,6 +72,8 @@ the work of our Silent Hill 3, Ratchet & Clank and Jak and Daxter Quest VR ports
   exist as options and are off by default
 - Spider-Man's full body: arms and hands following yours, fingers closing on what they touch, legs moving
   naturally in the air
+- A phone in your back pocket (reach behind your right hip and grab it): the map, your stats, settings, VR settings,
+  and a music player for your own songs, from a folder you fill with any file manager on the Quest or from a PC
 - A Spider-Man VR menu, a wrist HUD in first person (the game's own HUD in third person, never both), hints,
   vibration and a sound for every action
 - Every option in the launcher and in the in-game VR menu, under the same name; the port's VR features on by

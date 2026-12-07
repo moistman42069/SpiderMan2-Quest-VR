@@ -9,6 +9,7 @@ An unofficial fan port of **Spider-Man 2 (GameCube, 2004)** to VR, running **sta
 - Combat in the spirit of Arkham Shadow: punch toward an enemy to lunge at him, chain hits, punch toward the next guy to lunge there, web-zip into fights, uppercuts, ground slams, dodges with your body, web shots, grabs
 - Every Spider-Man 2 move and upgrade, done by the game itself, so it all feels right
 - Spider-Man's full body: arms and hands following yours, legs moving in the air
+- A phone in your back pocket: grab it for the map, your stats, settings, VR settings and your own music (drop songs in a folder on the Quest; play, skip, shuffle, volume)
 - The game's 3D city map one button away (on your wrist too if you want it); a wrist HUD in first person, the game's HUD in third
 - A sound and a vibration for every action; flashy impact effects are optional and off by default
 - All of SM2 Enhanced: 60 fps, 16:9, the new cameras, dive, momentum fixes, suit switching, all 65 codes as simple switches
